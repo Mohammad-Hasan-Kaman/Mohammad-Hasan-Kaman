@@ -39,9 +39,9 @@ and production web platforms.
 An open-source **media downloader for Windows** — **not a VPN**. Paste a link, see the
 real qualities with sizes, and download video, audio-only or video-only. 21 popular
 platforms have their own section in the app, and the download engine reaches more
-than 1,700 sites. For its own downloads it bypasses sanctions and filtering by
-itself, so no separate VPN is needed just to download; your system connection and
-other apps are untouched.
+than 1,700 sites. **No separate VPN is needed** — for its own downloads it
+bypasses sanctions and filtering by itself, so you do not need a separate VPN or
+filter-breaker just to download; your system connection and other apps are untouched.
 
 - Queue with pause/resume, retry and history; up to 3 downloads at once, multi-connection direct speed.
 - Playlists, channels, profiles and boards; webpage file scan; subtitles and thumbnails.
@@ -200,7 +200,7 @@ feedback that retrains the matching engine.
 
 ## 📌 Currently
 
-- 🎯 Shipping **[Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) v6.2.36** — open-source Windows media downloader, 21 platforms and more than 1,700 sites
+- 🎯 Shipping **[Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) v6.2.36** — open-source Windows media downloader (not a VPN), 21 platforms and more than 1,700 sites, no separate VPN needed
 - 🧠 Shipping **[kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) v3.6.18** — whole-book translation, trilingual interface, no separate VPN needed
 - 🩺 Running **[ai-counseling-widget](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget)** and **[ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot)** in production for counseling centers — live at **[kahaai.ir](https://kahaai.ir)**
 - 🩺 Turning real-world LLM-router debugging sessions into **[agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor)**
