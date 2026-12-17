@@ -170,6 +170,7 @@ feedback that retrains the matching engine.
 
 | Article | Covers |
 |---|---|
+| **[🎯 Kamand: a Windows media downloader that needs no separate VPN](https://mhkaman.com/en/articles/kamand-a-windows-media-downloader-that-needs-no-separate-vpn/)** | 21 platforms, more than 1,700 sites and a real download queue — a media downloader, not a VPN, with no separate VPN needed. |
 | **[📖 Building a Persian-first desktop translator for PDF and EPUB books](https://mhkaman.com/en/articles/building-a-persian-first-desktop-translator-for-pdf-and-epub-books/)** | Why a 300-page book fails in a chat window — chunking, rolling context, and a per-book structure template. |
 | **[🧠 Building an AI counseling widget that matches visitors to the right counselor](https://mhkaman.com/en/articles/building-an-ai-counseling-widget-that-matches-visitors-to-counselors/)** | Replacing the form-and-phone funnel with a conversational intake — without a hosted LLM. |
 | **[💬 Shipping a counseling bot on Bale](https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/)** | GHQ-28 screening, self-learning matching, and 12 conversation states inside a messenger. |
