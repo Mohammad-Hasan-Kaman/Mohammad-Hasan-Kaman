@@ -32,11 +32,30 @@ and production web platforms.
 
 *Ordered by GitHub stars — most-starred first.*
 
+### 🎯 [Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) · v6.2.36
+
+> **Cast Your Lasso. Claim Your Media.** — کمندت را بینداز، رسانه‌ات را بگیر
+
+An open-source **media downloader for Windows** — **not a VPN**. Paste a link, see the
+real qualities with sizes, and download video, audio-only or video-only. 21 popular
+platforms have their own section in the app, and the download engine reaches more
+than 1,700 sites. For its own downloads it bypasses sanctions and filtering by
+itself, so no separate VPN is needed just to download; your system connection and
+other apps are untouched.
+
+- Queue with pause/resume, retry and history; up to 3 downloads at once, multi-connection direct speed.
+- Playlists, channels, profiles and boards; webpage file scan; subtitles and thumbnails.
+- Interface in 7 languages, dark / light / system themes. No account, no telemetry.
+- Windows installer: [v6.2.36 release](https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36) · GPL-3.0
+
 ### 🤖 [kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · ⭐ 76 · v3.6.18
 
-**Translate whole books, not sentences.** A PyQt6 desktop studio that turns PDF & EPUB
-books into fluent academic Persian — and back into English — one page at a time or an
-entire book unattended.
+**Translate whole books, not sentences.** A PyQt6 desktop studio that translates PDF &
+EPUB books page by page or as a whole book unattended, in 12 directions across
+Persian, English, Arabic and French. The interface itself is trilingual
+(Persian / English / Arabic). **No separate VPN is needed** — an internal secure
+connection is used only for the app's own provider requests, and stays off when the
+provider is directly reachable.
 
 - **Whole-book automation** with pause/resume across restarts and app updates; every
   finished page is saved instantly to a per-file job store.
@@ -48,10 +67,8 @@ entire book unattended.
 - **RTL export** — HTML output shaped for right-to-left reading, plus EPUB.
 - **Privacy by design** — API keys encrypted with Windows DPAPI (labelled base64
   fallback), stored locally; the only network traffic is to the provider you configure.
-- **365 offline tests** that run headlessly — the core is deliberately Qt-free.
-- Works with **Gemini** or any **OpenAI-compatible** server. Ships as a Windows
-  `.exe` in [releases](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases)
-  (current: **v3.2.3**).
+- Works with **Gemini**, **Claude** or any **OpenAI-compatible** server, including local ones.
+- Windows installer: [v3.6.18 release](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18) · GPL-3.0
 
 ### 🩺 [agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor) · ⭐ 5 · v0.2.2
 
@@ -183,10 +200,10 @@ feedback that retrains the matching engine.
 
 ## 📌 Currently
 
-- 🧠 Shipping **[kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) v3.2.3** — whole-book Persian translation with a QC loop and DPAPI-encrypted keys
+- 🎯 Shipping **[Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) v6.2.36** — open-source Windows media downloader, 21 platforms and more than 1,700 sites
+- 🧠 Shipping **[kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) v3.6.18** — whole-book translation, trilingual interface, no separate VPN needed
 - 🩺 Running **[ai-counseling-widget](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget)** and **[ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot)** in production for counseling centers — live at **[kahaai.ir](https://kahaai.ir)**
 - 🩺 Turning real-world LLM-router debugging sessions into **[agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor)**
-- 🎓 Finishing secondary education (graduation expected mid-2028) while freelancing for international clients
 - 🤝 Open to collaborating on Python developer tools, AI agents and open-source projects
 
 ---
@@ -204,7 +221,7 @@ feedback that retrains the matching engine.
 
 ## 📄 License
 
-All repositories in this profile are released under the [MIT License](LICENSE).
+Each repository carries its own license — the flagship apps Kamand and Kaman AI Translator are GPL-3.0; see each project's `LICENSE` file.
 
 ## 🤝 Contributing
 
