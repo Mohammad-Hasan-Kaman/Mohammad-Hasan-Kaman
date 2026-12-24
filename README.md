@@ -32,7 +32,7 @@ and production web platforms.
 
 *Ordered by GitHub stars — most-starred first.*
 
-### 🎯 [Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) · v6.2.36
+### 🎯 [Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kamand?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kamand/stargazers) · v6.2.36
 
 > **Cast Your Lasso. Claim Your Media.** — کمندت را بینداز، رسانه‌ات را بگیر
 
@@ -48,7 +48,7 @@ filter-breaker just to download; your system connection and other apps are untou
 - Interface in 7 languages, dark / light / system themes. No account, no telemetry.
 - Windows installer: [v6.2.36 release](https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36) · GPL-3.0
 
-### 🤖 [kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · ⭐ 76 · v3.6.18
+### 🤖 [kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-ai-translator?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/stargazers) · v3.6.18
 
 **Translate whole books, not sentences.** A PyQt6 desktop studio that translates PDF &
 EPUB books page by page or as a whole book unattended, in 12 directions across
@@ -70,7 +70,7 @@ provider is directly reachable.
 - Works with **Gemini**, **Claude** or any **OpenAI-compatible** server, including local ones.
 - Windows installer: [v3.6.18 release](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18) · GPL-3.0
 
-### 🩺 [agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor) · ⭐ 5 · v0.2.2
+### 🩺 [agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/agent-stream-doctor?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor/stargazers) · v0.2.2
 
 **Diagnose why your LLM stream gave you nothing.** A zero-dependency Python CLI that
 reads raw SSE chat-completion captures and tells you exactly what went wrong — instead
@@ -90,7 +90,7 @@ of you staring at an empty response box.
 - **Usable as a library** — `from agent_stream_doctor import diagnose`.
 - Core is **stdlib only**; `--record` is the single optional dependency.
 
-### 🤖 [ai-counseling-widget](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget) · ⭐ 1 · v2.0.0
+### 🤖 [ai-counseling-widget](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/ai-counseling-widget?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-widget/stargazers) · v2.0.0
 
 **An AI intake system for counseling centers — shipped as a Persian RTL chat widget.**
 The AI *is* the product: it talks to every visitor, runs the GHQ-28 wellbeing screening,
@@ -112,7 +112,7 @@ extracts clinical concepts from what they say, and matches them to the right con
 
 🌐 Live product: **[kahaai.ir](https://kahaai.ir)**
 
-### 💬 [ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot) · ⭐ 1 · v1.0.0
+### 💬 [ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/ai-counseling-bot?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot/stargazers) · v1.0.0
 
 **The same intelligence, as a Bale messenger bot.** Guided intake → GHQ-28 screening →
 a self-learning engine ranks the counselors that fit the person's situation, and admins
@@ -139,28 +139,28 @@ feedback that retrains the matching engine.
 
 | Project | What it does |
 |---|---|
-| **[kaman-ai-chat](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-chat)** · ⭐ 1 | C# WinForms chat assistant (DeepSeek via OpenModel API) with native Windows text-to-speech, embedded send/receive sounds, and an API key resolved at runtime — env var, `app.config` or `%APPDATA%`. Single dependency-free `.exe`. |
+| **[kaman-ai-chat](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-chat)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-ai-chat?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-chat/stargazers) | C# WinForms chat assistant (DeepSeek via OpenModel API) with native Windows text-to-speech, embedded send/receive sounds, and an API key resolved at runtime — env var, `app.config` or `%APPDATA%`. Single dependency-free `.exe`. |
 
 ### 🔐 Security & Networking
 
 | Project | What it does |
 |---|---|
-| **[kaman-messenger](https://github.com/Mohammad-Hasan-Kaman/kaman-messenger)** · ⭐ 1 | Real-time encrypted messenger built from scratch: TCP sockets, Fernet (AES) traffic encryption, bcrypt auth, rate limiting, SQLite storage, CustomTkinter GUI. Ships as client + server `.exe`. |
+| **[kaman-messenger](https://github.com/Mohammad-Hasan-Kaman/kaman-messenger)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-messenger?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-messenger/stargazers) | Real-time encrypted messenger built from scratch: TCP sockets, Fernet (AES) traffic encryption, bcrypt auth, rate limiting, SQLite storage, CustomTkinter GUI. Ships as client + server `.exe`. |
 
 ### 🌐 Web Platforms
 
 | Project | What it does |
 |---|---|
-| **[kaman-portfolio](https://github.com/Mohammad-Hasan-Kaman/kaman-portfolio)** · ⭐ 1 | Trilingual (EN/FA/AR) Django portfolio — every page editable from admin, trilingual PDF CV generator with RTL shaping, privacy-friendly server-side analytics, sitemap/robots/llms.txt built in. **Live at [mhkaman.com](https://mhkaman.com)** |
-| **[dr-kaman-site](https://github.com/Mohammad-Hasan-Kaman/dr-kaman-site)** · ⭐ 1 | Multimedia archive for Dr. Mohammad Reza Kaman — audio, video, books, articles. Django + nginx + gunicorn on a Linux VPS. **Live at [drkaman.ir](https://drkaman.ir)** |
-| **[planikaa-portal](https://github.com/Mohammad-Hasan-Kaman/planikaa-portal)** · ⭐ 1 | Django educational platform: exam & competition analysis with visual dashboards, an educational blog, a review/feedback system, Jalali (Persian) calendar support and `django-allauth` accounts. |
+| **[kaman-portfolio](https://github.com/Mohammad-Hasan-Kaman/kaman-portfolio)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-portfolio?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-portfolio/stargazers) | Trilingual (EN/FA/AR) Django portfolio — every page editable from admin, trilingual PDF CV generator with RTL shaping, privacy-friendly server-side analytics, sitemap/robots/llms.txt built in. **Live at [mhkaman.com](https://mhkaman.com)** |
+| **[dr-kaman-site](https://github.com/Mohammad-Hasan-Kaman/dr-kaman-site)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/dr-kaman-site?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/dr-kaman-site/stargazers) | Multimedia archive for Dr. Mohammad Reza Kaman — audio, video, books, articles. Django + nginx + gunicorn on a Linux VPS. **Live at [drkaman.ir](https://drkaman.ir)** |
+| **[planikaa-portal](https://github.com/Mohammad-Hasan-Kaman/planikaa-portal)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/planikaa-portal?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/planikaa-portal/stargazers) | Django educational platform: exam & competition analysis with visual dashboards, an educational blog, a review/feedback system, Jalali (Persian) calendar support and `django-allauth` accounts. |
 
 ### 🖥 Desktop Tools & Bots
 
 | Project | What it does |
 |---|---|
-| **[quran-group-bot](https://github.com/Mohammad-Hasan-Kaman/quran-group-bot)** · ⭐ 1 | Serverless Bale bot that runs a 30-person weekly Quran juz reading circle — Cloudflare Workers + KV, cron-scheduled posts, rotating juz assignment, weekly hadith. |
-| **[kaman-web-browser](https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser)** · ⭐ 1 | Lightweight multi-tab Windows browser on Microsoft Edge WebView2 (Chromium) with smart URL-vs-search routing. |
+| **[quran-group-bot](https://github.com/Mohammad-Hasan-Kaman/quran-group-bot)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/quran-group-bot?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/quran-group-bot/stargazers) | Serverless Bale bot that runs a 30-person weekly Quran juz reading circle — Cloudflare Workers + KV, cron-scheduled posts, rotating juz assignment, weekly hadith. |
+| **[kaman-web-browser](https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-web-browser?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser/stargazers) | Lightweight multi-tab Windows browser on Microsoft Edge WebView2 (Chromium) with smart URL-vs-search routing. |
 
 ---
 
