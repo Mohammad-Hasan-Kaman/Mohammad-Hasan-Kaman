@@ -47,7 +47,6 @@ filter-breaker just to download; your system connection and other apps are untou
 - Playlists, channels, profiles and boards; webpage file scan; subtitles and thumbnails.
 - Interface in 7 languages, dark / light / system themes. No account, no telemetry.
 - Windows installer: [v6.2.36 release](https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36) · GPL-3.0
-- **Video tutorial (Persian):** [Watch on YouTube](https://youtu.be/ewXRPnT6Hh8) · **Persian tutorial on Telegram:** [channel post](https://t.me/mohaka_programmer/384)
 
 ### 🤖 [kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-ai-translator?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/stargazers) · v3.6.18
 
@@ -70,7 +69,6 @@ provider is directly reachable.
   fallback), stored locally; the only network traffic is to the provider you configure.
 - Works with **Gemini**, **Claude** or any **OpenAI-compatible** server, including local ones.
 - Windows installer: [v3.6.18 release](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18) · GPL-3.0
-- **Video tutorial (Persian):** [Watch on YouTube](https://youtu.be/7-6mN4oFBtQ) · **Persian tutorial on Telegram:** [channel post](https://t.me/mohaka_programmer/358)
 
 ### 🩺 [agent-stream-doctor](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/agent-stream-doctor?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/agent-stream-doctor/stargazers) · v0.2.2
 
