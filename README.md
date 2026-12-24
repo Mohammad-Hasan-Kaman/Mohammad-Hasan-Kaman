@@ -43,7 +43,7 @@ than 1,700 sites. **No separate VPN is needed** — for its own downloads it
 bypasses sanctions and filtering by itself, so you do not need a separate VPN or
 filter-breaker just to download; your system connection and other apps are untouched.
 
-- Queue with pause/resume, retry and history; up to 3 downloads at once, multi-connection direct speed.
+- Queue with pause/resume, retry and history; simultaneous downloads automatic by measured speed, or fixed 1–6 in Settings, multi-connection direct speed.
 - Playlists, channels, profiles and boards; webpage file scan; subtitles and thumbnails.
 - Interface in 7 languages, dark / light / system themes. No account, no telemetry.
 - Windows installer: [v6.2.36 release](https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36) · GPL-3.0
@@ -64,7 +64,7 @@ provider is directly reachable.
 - **Quality pipeline** — a QC review loop, per-page chunking with context rolling, and
   scanned-page support — a page with no text layer is sent to the model as an
   image and transcribed before translation.
-- **RTL export** — HTML output shaped for right-to-left reading, plus EPUB.
+- **RTL export** — HTML output shaped for right-to-left reading, plus TXT and Markdown.
 - **Privacy by design** — API keys encrypted with Windows DPAPI (labelled base64
   fallback), stored locally; the only network traffic is to the provider you configure.
 - Works with **Gemini**, **Claude** or any **OpenAI-compatible** server, including local ones.
@@ -112,9 +112,9 @@ extracts clinical concepts from what they say, and matches them to the right con
 
 🌐 Live product: **[kahaai.ir](https://kahaai.ir)**
 
-### 💬 [ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/ai-counseling-bot?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot/stargazers) · v1.0.0
+### 💬 [ai-counseling-bot](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/ai-counseling-bot?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/ai-counseling-bot/stargazers) · v1.1.0
 
-**The same intelligence, as a Bale messenger bot.** Guided intake → GHQ-28 screening →
+**The same intelligence, as a Telegram bot.** (First released for Bale as v1.0.0; moved to Telegram in v1.1.0.) Guided intake → GHQ-28 screening →
 a self-learning engine ranks the counselors that fit the person's situation, and admins
 run everything from inside the chat: statistics, Excel import/export, broadcasts, and
 feedback that retrains the matching engine.
@@ -173,7 +173,7 @@ feedback that retrains the matching engine.
 | **[🎯 Kamand: a Windows media downloader that needs no separate VPN](https://mhkaman.com/en/articles/kamand-a-windows-media-downloader-that-needs-no-separate-vpn/)** | 21 platforms, more than 1,700 sites and a real download queue — a media downloader, not a VPN, with no separate VPN needed. |
 | **[📖 Building a Persian-first desktop translator for PDF and EPUB books](https://mhkaman.com/en/articles/building-a-persian-first-desktop-translator-for-pdf-and-epub-books/)** | Why a 300-page book fails in a chat window — chunking, rolling context, and a per-book structure template. |
 | **[🧠 Building an AI counseling widget that matches visitors to the right counselor](https://mhkaman.com/en/articles/building-an-ai-counseling-widget-that-matches-visitors-to-counselors/)** | Replacing the form-and-phone funnel with a conversational intake — without a hosted LLM. |
-| **[💬 Shipping a counseling bot on Bale](https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-bale-with-ghq-28-screening-and-self-learning-matching/)** | GHQ-28 screening, self-learning matching, and 12 conversation states inside a messenger. |
+| **[💬 Shipping a counseling bot on Telegram](https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/)** | GHQ-28 screening, self-learning matching, and 12 conversation states inside a messenger. |
 | **[🩺 Why is my LLM stream empty? A field guide to broken SSE responses](https://mhkaman.com/en/articles/why-is-my-llm-stream-empty/)** | The four failure modes behind empty streaming responses — and the tool that diagnoses them. |
 
 ---
