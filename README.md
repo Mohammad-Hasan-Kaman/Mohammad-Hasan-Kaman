@@ -22,15 +22,15 @@ and production web platforms.
 
 ## 🧩 Languages
 
-![Python](https://img.shields.io/badge/Python-70.56%25-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-14.62%25-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-7.07%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-5.94%25-1572B6?style=for-the-badge&logo=css&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-1.67%25-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
-*Byte share across the 11 public project repositories, from the GitHub `/languages` API.*
+*Languages across my public project repositories.*
 
 ---
 
 ## 🚀 Flagship Projects
 
-*Ordered by GitHub stars — most-starred first.*
+*The projects I ship and maintain.*
 
 ### 🎯 [Kamand](https://github.com/Mohammad-Hasan-Kaman/kamand) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kamand?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kamand/stargazers) · v6.2.36
 
@@ -161,6 +161,7 @@ feedback that retrains the matching engine.
 |---|---|
 | **[quran-group-bot](https://github.com/Mohammad-Hasan-Kaman/quran-group-bot)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/quran-group-bot?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/quran-group-bot/stargazers) | Serverless Bale bot that runs a 30-person weekly Quran juz reading circle — Cloudflare Workers + KV, cron-scheduled posts, rotating juz assignment, weekly hadith. |
 | **[kaman-web-browser](https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-web-browser?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-web-browser/stargazers) | Lightweight multi-tab Windows browser on Microsoft Edge WebView2 (Chromium) with smart URL-vs-search routing. |
+| **[wave-rider](https://github.com/Mohammad-Hasan-Kaman/wave-rider)** [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/wave-rider?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/wave-rider/stargazers) | One-button arcade game built for ArvanCloud Game On Edge. |
 
 ---
 
@@ -172,6 +173,7 @@ feedback that retrains the matching engine.
 |---|---|
 | **[🎯 Kamand: a Windows media downloader that needs no separate VPN](https://mhkaman.com/en/articles/kamand-a-windows-media-downloader-that-needs-no-separate-vpn/)** | 21 platforms, more than 1,700 sites and a real download queue — a media downloader, not a VPN, with no separate VPN needed. |
 | **[📖 Building a Persian-first desktop translator for PDF and EPUB books](https://mhkaman.com/en/articles/building-a-persian-first-desktop-translator-for-pdf-and-epub-books/)** | Why a 300-page book fails in a chat window — chunking, rolling context, and a per-book structure template. |
+| **[📄 Why Persian and Arabic text breaks in PDF](https://mhkaman.com/en/articles/why-persian-and-arabic-text-breaks-in-pdf/)** | How RTL text gets mangled in PDF extraction — and what actually fixes it. |
 | **[🧠 Building an AI counseling widget that matches visitors to the right counselor](https://mhkaman.com/en/articles/building-an-ai-counseling-widget-that-matches-visitors-to-counselors/)** | Replacing the form-and-phone funnel with a conversational intake — without a hosted LLM. |
 | **[💬 Shipping a counseling bot on Telegram](https://mhkaman.com/en/articles/shipping-a-counseling-bot-on-telegram-with-ghq-28-screening-and-self-learning-matching/)** | GHQ-28 screening, self-learning matching, and 12 conversation states inside a messenger. |
 | **[🩺 Why is my LLM stream empty? A field guide to broken SSE responses](https://mhkaman.com/en/articles/why-is-my-llm-stream-empty/)** | The four failure modes behind empty streaming responses — and the tool that diagnoses them. |
@@ -214,7 +216,9 @@ feedback that retrains the matching engine.
 [![Portfolio](https://img.shields.io/badge/Portfolio-mhkaman.com-0969DA?style=flat&logo=googlechrome&logoColor=white)](https://mhkaman.com)
 [![Kahaai](https://img.shields.io/badge/Live%20Product-kahaai.ir-0969DA?style=flat&logo=googlechrome&logoColor=white)](https://kahaai.ir)
 [![X/Twitter](https://img.shields.io/badge/X-@kaman_hasan0975-black?style=flat&logo=x)](https://x.com/kaman_hasan0975)
-[![Telegram](https://img.shields.io/badge/Telegram-@mohakap-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/mohakap)
+[![Telegram](https://img.shields.io/badge/Telegram-@mohaka__programmer-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/mohaka_programmer)
+[![Instagram](https://img.shields.io/badge/Instagram-@mohaka__programmer-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mohaka_programmer/)
+[![YouTube](https://img.shields.io/badge/YouTube-@mohakaprogrammer-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@mohakaprogrammer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kaman--programmer-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaman-programmer)
 [![Email](https://img.shields.io/badge/Email-mohammadhasankaman%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mohammadhasankaman@gmail.com)
 
