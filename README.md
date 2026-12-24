@@ -47,7 +47,7 @@ filter-breaker just to download; your system connection and other apps are untou
 - Playlists, channels, profiles and boards; webpage file scan; subtitles and thumbnails.
 - Interface in 7 languages, dark / light / system themes. No account, no telemetry.
 - Windows installer: [v6.2.36 release](https://github.com/Mohammad-Hasan-Kaman/kamand/releases/tag/v6.2.36) · GPL-3.0
-- **Video tutorial (Persian):** [Watch on YouTube](https://youtu.be/ewXRPnT6Hh8)
+- **Video tutorial (Persian):** [Watch on YouTube](https://youtu.be/ewXRPnT6Hh8) · **Persian tutorial on Telegram:** [channel post](https://t.me/mohaka_programmer/384)
 
 ### 🤖 [kaman-ai-translator](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) [![GitHub stars](https://img.shields.io/github/stars/Mohammad-Hasan-Kaman/kaman-ai-translator?style=flat&label=stars&color=yellow)](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/stargazers) · v3.6.18
 
